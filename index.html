@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="M-Hub Accounts demo dashboard for CIS subcontractors, income, expenses and HMRC working figures.">
+  <title>M-Hub Accounts</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div><span class="mark">M</span><strong>M-Hub Accounts</strong></div>
+    <span class="badge">Demo data</span>
+  </header>
+  <main class="shell">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">CIS & SELF-ASSESSMENT WORKSPACE</p>
+        <h1>Know where the money went.</h1>
+        <p>Track gross income, CIS deductions, expenses and the figures needed for an HMRC return.</p>
+      </div>
+      <div class="notice">Illustrative figures only — not for submission.</div>
+    </section>
+
+    <section id="kpis" class="grid kpis"></section>
+
+    <section class="grid two">
+      <article class="panel">
+        <div class="panel-head"><h2>CIS reconciliation</h2><span>2025/26</span></div>
+        <div class="table-wrap"><table><thead><tr><th>Contractor</th><th>Gross</th><th>CIS</th><th>Net</th></tr></thead><tbody id="cisRows"></tbody></table></div>
+      </article>
+      <article class="panel">
+        <div class="panel-head"><h2>HMRC working figures</h2><span>Draft</span></div>
+        <div id="hmrcRows" class="metric-list"></div>
+      </article>
+    </section>
+
+    <section class="grid two">
+      <article class="panel">
+        <div class="panel-head"><h2>Income mix</h2><span>Gross receipts</span></div>
+        <div id="incomeBars" class="bars"></div>
+      </article>
+      <article class="panel">
+        <div class="panel-head"><h2>Expense categories</h2><span>Approximate</span></div>
+        <div id="expenseRows" class="metric-list compact"></div>
+      </article>
+    </section>
+
+    <section class="panel callout">
+      <div><h2>Offline record pack</h2><p>The companion Excel workbook keeps the audit trail: income, CIS vouchers, expenses, bank classifications, personal transfers and evidence.</p></div>
+      <a href="README.md">Repository notes</a>
+    </section>
+  </main>
+  <footer>Built as an M-Hub proof of concept.</footer>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

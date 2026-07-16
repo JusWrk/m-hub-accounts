@@ -1,0 +1,22 @@
+{
+  "taxYear":"2025/26",
+  "cis":[
+    {"contractor":"DJ Retail","gross":4435,"cis":887,"net":3548},
+    {"contractor":"Pressure Parts","gross":10290,"cis":2058,"net":8232}
+  ],
+  "income":[
+    {"source":"CIS contractors","amount":14725},
+    {"source":"EVRI / Collective","amount":4200},
+    {"source":"Just Eat","amount":1850},
+    {"source":"Other receipts","amount":650}
+  ],
+  "expenses":[
+    {"category":"Vehicle & fuel","amount":2850},
+    {"category":"Insurance","amount":780},
+    {"category":"Phone & internet","amount":620},
+    {"category":"Tools & equipment","amount":540},
+    {"category":"Subsistence & travel","amount":940},
+    {"category":"Other allowable costs","amount":1150}
+  ],
+  "totals":{"turnover":21425,"expenses":6880,"profit":14545,"cis":2945,"refund":2550}
+}
